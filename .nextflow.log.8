@@ -1,0 +1,73 @@
+Feb-26 15:05:03.289 [main] DEBUG nextflow.cli.Launcher - $> nextflow run main.nf --reads 'test_data/*_{1,2}.fastq.gz' --reference_dir test_reference -resume
+Feb-26 15:05:03.408 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 25.04.7
+Feb-26 15:05:03.436 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/karthik/.nextflow/plugins; core-plugins: nf-amazon@2.15.0-patch1,nf-azure@1.16.0-patch1,nf-cloudcache@0.4.3,nf-codecommit@0.2.3,nf-console@1.2.1,nf-google@1.21.1,nf-k8s@1.0.0,nf-tower@1.11.4-patch1,nf-wave@1.12.1
+Feb-26 15:05:03.465 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Feb-26 15:05:03.466 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Feb-26 15:05:03.470 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
+Feb-26 15:05:03.485 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Feb-26 15:05:03.512 [main] DEBUG nextflow.config.ConfigBuilder - Found config local: /home/karthik/wes-pipeline/nextflow.config
+Feb-26 15:05:03.515 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /home/karthik/wes-pipeline/nextflow.config
+Feb-26 15:05:03.553 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/karthik/.nextflow/secrets/store.json
+Feb-26 15:05:03.558 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@bb095] - activable => nextflow.secret.LocalSecretsProvider@bb095
+Feb-26 15:05:03.575 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `standard`
+Feb-26 15:05:04.258 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 from script declaration
+Feb-26 15:05:04.274 [main] DEBUG nextflow.cli.CmdRun - Launching `main.nf` [kickass_agnesi] DSL2 - revision: 3422a3a14e
+Feb-26 15:05:04.277 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Feb-26 15:05:04.277 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Feb-26 15:05:04.347 [main] DEBUG nextflow.Session - Session UUID: 46e6d5bc-f2d9-45ed-9b99-6d84707076e4
+Feb-26 15:05:04.347 [main] DEBUG nextflow.Session - Run name: kickass_agnesi
+Feb-26 15:05:04.347 [main] DEBUG nextflow.Session - Executor pool size: 12
+Feb-26 15:05:04.359 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Feb-26 15:05:04.367 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=36; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Feb-26 15:05:04.394 [main] DEBUG nextflow.cli.CmdRun - 
+  Version: 25.04.7 build 5955
+  Created: 08-09-2025 13:29 UTC (18:59 IDT)
+  System: Linux 6.17.0-14-generic
+  Runtime: Groovy 4.0.26 on OpenJDK 64-Bit Server VM 21.0.10+7-Ubuntu-124.04
+  Encoding: UTF-8 (UTF-8)
+  Process: 24849@karthik-LOQ-15IAX9 [127.0.1.1]
+  CPUs: 12 - Mem: 15.3 GB (4.2 GB) - Swap: 4 GB (4 GB)
+Feb-26 15:05:04.431 [main] DEBUG nextflow.Session - Work-dir: /home/karthik/wes-pipeline/work [ext2/ext3]
+Feb-26 15:05:04.432 [main] DEBUG nextflow.Session - Script base path does not exist or is not a directory: /home/karthik/wes-pipeline/bin
+Feb-26 15:05:04.446 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Feb-26 15:05:04.458 [main] DEBUG nextflow.Session - Observer factory: DefaultObserverFactory
+Feb-26 15:05:04.465 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Feb-26 15:05:04.498 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Feb-26 15:05:04.510 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 13; maxThreads: 1000
+Feb-26 15:05:04.605 [main] DEBUG nextflow.Session - Session start
+Feb-26 15:05:04.869 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Feb-26 15:05:05.171 [main] WARN  nextflow.script.ScriptBinding - Access to undefined parameter `refrence_dir` -- Initialise it to a default value eg. `params.refrence_dir = some_value`
+Feb-26 15:05:05.179 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Script_9dd6c2c34a2bf61e: /home/karthik/wes-pipeline/modules/bwa_align.nf
+  Script_b0520bbd96588448: /home/karthik/wes-pipeline/main.nf
+  Script_19277c6bc144a923: /home/karthik/wes-pipeline/modules/fastqc.nf
+Feb-26 15:05:05.179 [main] DEBUG nextflow.Session - Session aborted -- Cause: Argument of `file` function cannot be null
+Feb-26 15:05:05.197 [main] ERROR nextflow.cli.Launcher - Argument of `file` function cannot be null
+java.lang.IllegalArgumentException: Argument of `file` function cannot be null
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.Nextflow.file(Nextflow.groovy:121)
+	at nextflow.Nextflow.file(Nextflow.groovy)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at Script_b0520bbd96588448$_runScript_closure1$_closure2.doCall(Script_b0520bbd96588448:20)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+	at org.codehaus.groovy.runtime.metaclass.ClosureMetaClass.invokeMethod(ClosureMetaClass.java:280)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at groovy.lang.Closure.call(Closure.java:433)
+	at groovy.lang.Closure.call(Closure.java:412)
+	at nextflow.script.WorkflowDef.run0(WorkflowDef.groovy:205)
+	at nextflow.script.WorkflowDef.run(WorkflowDef.groovy:189)
+	at nextflow.script.BindableDef.invoke_a(BindableDef.groovy:51)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.script.BaseScript.run0(BaseScript.groovy:182)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.script.BaseScript.run(BaseScript.groovy:193)
+	at nextflow.script.parser.v1.ScriptLoaderV1.runScript(ScriptLoaderV1.groovy:246)
+	at nextflow.script.parser.v1.ScriptLoaderV1.runScript(ScriptLoaderV1.groovy)
+	at nextflow.script.ScriptRunner.run(ScriptRunner.groovy:246)
+	at nextflow.script.ScriptRunner.execute(ScriptRunner.groovy:139)
+	at nextflow.cli.CmdRun.run(CmdRun.groovy:379)
+	at nextflow.cli.Launcher.run(Launcher.groovy:513)
+	at nextflow.cli.Launcher.main(Launcher.groovy:673)

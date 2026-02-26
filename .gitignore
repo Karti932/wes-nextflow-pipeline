@@ -1,0 +1,7 @@
+work/
+results/
+.nextflow/
+.singularity/
+test_data/
+test_reference/
+*.log
