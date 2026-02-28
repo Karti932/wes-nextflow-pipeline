@@ -1,104 +1,250 @@
-Feb-26 16:43:39.083 [main] DEBUG nextflow.cli.Launcher - $> nextflow run main.nf --reads 'test_data/*_{1,2}.fastq.gz' --reference_dir test_reference -resume
-Feb-26 16:43:39.155 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 25.04.7
-Feb-26 16:43:39.171 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/karthik/.nextflow/plugins; core-plugins: nf-amazon@2.15.0-patch1,nf-azure@1.16.0-patch1,nf-cloudcache@0.4.3,nf-codecommit@0.2.3,nf-console@1.2.1,nf-google@1.21.1,nf-k8s@1.0.0,nf-tower@1.11.4-patch1,nf-wave@1.12.1
-Feb-26 16:43:39.189 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
-Feb-26 16:43:39.189 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
-Feb-26 16:43:39.191 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
-Feb-26 16:43:39.200 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
-Feb-26 16:43:39.215 [main] DEBUG nextflow.config.ConfigBuilder - Found config local: /home/karthik/wes-pipeline/nextflow.config
-Feb-26 16:43:39.217 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /home/karthik/wes-pipeline/nextflow.config
-Feb-26 16:43:39.239 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/karthik/.nextflow/secrets/store.json
-Feb-26 16:43:39.242 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@bb095] - activable => nextflow.secret.LocalSecretsProvider@bb095
-Feb-26 16:43:39.251 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `standard`
-Feb-26 16:43:39.649 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 from script declaration
-Feb-26 16:43:39.659 [main] DEBUG nextflow.cli.CmdRun - Launching `main.nf` [shrivelled_jones] DSL2 - revision: b414cfdb98
-Feb-26 16:43:39.660 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
-Feb-26 16:43:39.660 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
-Feb-26 16:43:39.704 [main] DEBUG nextflow.Session - Session UUID: 068792bb-8daf-4ece-bf98-f3fadc2ce649
-Feb-26 16:43:39.705 [main] DEBUG nextflow.Session - Run name: shrivelled_jones
-Feb-26 16:43:39.705 [main] DEBUG nextflow.Session - Executor pool size: 12
-Feb-26 16:43:39.713 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
-Feb-26 16:43:39.719 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=36; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
-Feb-26 16:43:39.737 [main] DEBUG nextflow.cli.CmdRun - 
+Feb-26 16:51:56.887 [main] DEBUG nextflow.cli.Launcher - $> nextflow run main.nf --reads 'test_data/*_{1,2}.fastq.gz' --reference_dir test_reference -profile singularity -resume
+Feb-26 16:51:56.960 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 25.04.7
+Feb-26 16:51:56.977 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/karthik/.nextflow/plugins; core-plugins: nf-amazon@2.15.0-patch1,nf-azure@1.16.0-patch1,nf-cloudcache@0.4.3,nf-codecommit@0.2.3,nf-console@1.2.1,nf-google@1.21.1,nf-k8s@1.0.0,nf-tower@1.11.4-patch1,nf-wave@1.12.1
+Feb-26 16:51:56.995 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Feb-26 16:51:56.996 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Feb-26 16:51:56.998 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
+Feb-26 16:51:57.007 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Feb-26 16:51:57.022 [main] DEBUG nextflow.config.ConfigBuilder - Found config local: /home/karthik/wes-pipeline/nextflow.config
+Feb-26 16:51:57.024 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /home/karthik/wes-pipeline/nextflow.config
+Feb-26 16:51:57.046 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/karthik/.nextflow/secrets/store.json
+Feb-26 16:51:57.049 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@5560bcdf] - activable => nextflow.secret.LocalSecretsProvider@5560bcdf
+Feb-26 16:51:57.059 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `singularity`
+Feb-26 16:51:57.424 [main] DEBUG nextflow.config.ConfigBuilder - Available config profiles: [standard, singularity]
+Feb-26 16:51:57.447 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 from script declaration
+Feb-26 16:51:57.456 [main] DEBUG nextflow.cli.CmdRun - Launching `main.nf` [distraught_lovelace] DSL2 - revision: 1f000e2b34
+Feb-26 16:51:57.458 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Feb-26 16:51:57.458 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Feb-26 16:51:57.493 [main] DEBUG nextflow.Session - Session UUID: 068792bb-8daf-4ece-bf98-f3fadc2ce649
+Feb-26 16:51:57.494 [main] DEBUG nextflow.Session - Run name: distraught_lovelace
+Feb-26 16:51:57.494 [main] DEBUG nextflow.Session - Executor pool size: 12
+Feb-26 16:51:57.500 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Feb-26 16:51:57.504 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=36; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Feb-26 16:51:57.519 [main] DEBUG nextflow.cli.CmdRun - 
   Version: 25.04.7 build 5955
   Created: 08-09-2025 13:29 UTC (18:59 IDT)
   System: Linux 6.17.0-14-generic
   Runtime: Groovy 4.0.26 on OpenJDK 64-Bit Server VM 21.0.10+7-Ubuntu-124.04
   Encoding: UTF-8 (UTF-8)
-  Process: 31385@karthik-LOQ-15IAX9 [127.0.1.1]
+  Process: 32111@karthik-LOQ-15IAX9 [127.0.1.1]
   CPUs: 12 - Mem: 15.3 GB (1.7 GB) - Swap: 4 GB (4 GB)
-Feb-26 16:43:39.768 [main] DEBUG nextflow.Session - Work-dir: /home/karthik/wes-pipeline/work [ext2/ext3]
-Feb-26 16:43:39.769 [main] DEBUG nextflow.Session - Script base path does not exist or is not a directory: /home/karthik/wes-pipeline/bin
-Feb-26 16:43:39.778 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
-Feb-26 16:43:39.787 [main] DEBUG nextflow.Session - Observer factory: DefaultObserverFactory
-Feb-26 16:43:39.791 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
-Feb-26 16:43:39.815 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
-Feb-26 16:43:39.823 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 13; maxThreads: 1000
-Feb-26 16:43:39.903 [main] DEBUG nextflow.Session - Session start
-Feb-26 16:43:40.015 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
-Feb-26 16:43:40.023 [main] ERROR nextflow.cli.Launcher - Script compilation error
-- file : /home/karthik/wes-pipeline/main.nf
-- cause: Unexpected input: '{' @ line 20, column 10.
-   workflow {
-            ^
+Feb-26 16:51:57.543 [main] DEBUG nextflow.Session - Work-dir: /home/karthik/wes-pipeline/work [ext2/ext3]
+Feb-26 16:51:57.544 [main] DEBUG nextflow.Session - Script base path does not exist or is not a directory: /home/karthik/wes-pipeline/bin
+Feb-26 16:51:57.554 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Feb-26 16:51:57.562 [main] DEBUG nextflow.Session - Observer factory: DefaultObserverFactory
+Feb-26 16:51:57.566 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Feb-26 16:51:57.586 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Feb-26 16:51:57.594 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 13; maxThreads: 1000
+Feb-26 16:51:57.649 [main] DEBUG nextflow.Session - Session start
+Feb-26 16:51:57.810 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Feb-26 16:51:58.145 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withName:FASTQC` matches process FASTQC
+Feb-26 16:51:58.153 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Feb-26 16:51:58.153 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Feb-26 16:51:58.159 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+Feb-26 16:51:58.166 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=12; memory=15.3 GB; capacity=12; pollInterval=100ms; dumpInterval=5m
+Feb-26 16:51:58.168 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+Feb-26 16:51:58.187 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'FASTQC': maxForks=0; fair=false; array=0
+Feb-26 16:51:58.233 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withName:BWA_ALIGN` matches process BWA_ALIGN
+Feb-26 16:51:58.236 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Feb-26 16:51:58.236 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Feb-26 16:51:58.237 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'BWA_ALIGN': maxForks=0; fair=false; array=0
+Feb-26 16:51:58.246 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Feb-26 16:51:58.247 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Feb-26 16:51:58.248 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'SORT_BAM': maxForks=0; fair=false; array=0
+Feb-26 16:51:58.255 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withName:MARKDUP` matches process MARKDUP
+Feb-26 16:51:58.257 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Feb-26 16:51:58.257 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Feb-26 16:51:58.258 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'MARKDUP': maxForks=0; fair=false; array=0
+Feb-26 16:51:58.267 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Feb-26 16:51:58.267 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Feb-26 16:51:58.268 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'INDEX_BAM': maxForks=0; fair=false; array=0
+Feb-26 16:51:58.276 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withName:HAPLOTYPECALLER` matches process HAPLOTYPECALLER
+Feb-26 16:51:58.278 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Feb-26 16:51:58.278 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Feb-26 16:51:58.279 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'HAPLOTYPECALLER': maxForks=0; fair=false; array=0
+Feb-26 16:51:58.283 [main] DEBUG nextflow.Session - Workflow process names [dsl2]: FASTQC, BWA_ALIGN, MARKDUP, INDEX_BAM, SORT_BAM, HAPLOTYPECALLER
+Feb-26 16:51:58.293 [main] WARN  nextflow.Session - There's no process matching config selector: SORT
+Feb-26 16:51:58.295 [main] DEBUG nextflow.Session - Igniting dataflow network (7)
+Feb-26 16:51:58.299 [PathVisitor-1] DEBUG nextflow.file.PathVisitor - files for syntax: glob; folder: test_data/; pattern: *_{1,2}.fastq.gz; options: [:]
+Feb-26 16:51:58.299 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > FASTQC
+Feb-26 16:51:58.300 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > BWA_ALIGN
+Feb-26 16:51:58.300 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > SORT_BAM
+Feb-26 16:51:58.300 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > MARKDUP
+Feb-26 16:51:58.300 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > INDEX_BAM
+Feb-26 16:51:58.301 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > HAPLOTYPECALLER
+Feb-26 16:51:58.301 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Script_d675c9d34798cb14: /home/karthik/wes-pipeline/modules/index_bam.nf
+  Script_9dd6c2c34a2bf61e: /home/karthik/wes-pipeline/modules/bwa_align.nf
+  Script_92f4908e62695bff: /home/karthik/wes-pipeline/modules/haplotypecaller.nf
+  Script_9c06706e4e671b6c: /home/karthik/wes-pipeline/modules/markdup.nf
+  Script_514dfee19a1fb823: /home/karthik/wes-pipeline/main.nf
+  Script_84f21d8f52926fb5: /home/karthik/wes-pipeline/modules/samtools_sort.nf
+  Script_19277c6bc144a923: /home/karthik/wes-pipeline/modules/fastqc.nf
+Feb-26 16:51:58.301 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Feb-26 16:51:58.301 [main] DEBUG nextflow.Session - Session await
+Feb-26 16:51:58.385 [Actor Thread 6] INFO  nextflow.container.SingularityCache - Pulling Singularity image docker://biocontainers/bwa:v0.7.17_cv1 [cache /home/karthik/.singularity/biocontainers-bwa-v0.7.17_cv1.img]
+Feb-26 16:51:58.385 [Actor Thread 9] INFO  nextflow.container.SingularityCache - Pulling Singularity image docker://biocontainers/fastqc:v0.11.9_cv8 [cache /home/karthik/.singularity/biocontainers-fastqc-v0.11.9_cv8.img]
+Feb-26 16:51:58.395 [Actor Thread 10] DEBUG nextflow.processor.TaskProcessor - Handling unexpected condition for
+  task: name=BWA_ALIGN (1); work-dir=null
+  error [java.lang.IllegalStateException]: java.lang.IllegalStateException: Failed to pull singularity image
+  command: singularity pull  --name biocontainers-bwa-v0.7.17_cv1.img.pulling.1772104918386 docker://biocontainers/bwa:v0.7.17_cv1 > /dev/null
+  status : 127
+  hint   : Try and increase singularity.pullTimeout in the config (current is "20m")
+  message:
+    bash: line 1: singularity: command not found
 
-1 error
+Feb-26 16:51:58.395 [Actor Thread 12] DEBUG nextflow.processor.TaskProcessor - Handling unexpected condition for
+  task: name=FASTQC (1); work-dir=null
+  error [java.lang.IllegalStateException]: java.lang.IllegalStateException: Failed to pull singularity image
+  command: singularity pull  --name biocontainers-fastqc-v0.11.9_cv8.img.pulling.1772104918386 docker://biocontainers/fastqc:v0.11.9_cv8 > /dev/null
+  status : 127
+  hint   : Try and increase singularity.pullTimeout in the config (current is "20m")
+  message:
+    bash: line 1: singularity: command not found
 
-NOTE: If this is the beginning of a process or workflow, there may be a syntax error in the body, such as a missing or extra comma, for which a more specific error message could not be produced.
-nextflow.exception.ScriptCompilationException: Script compilation error
-- file : /home/karthik/wes-pipeline/main.nf
-- cause: Unexpected input: '{' @ line 20, column 10.
-   workflow {
-            ^
+Feb-26 16:51:58.400 [Actor Thread 11] DEBUG nextflow.processor.TaskProcessor - Handling unexpected condition for
+  task: name=BWA_ALIGN; work-dir=null
+  error [java.lang.InterruptedException]: java.lang.InterruptedException
+Feb-26 16:51:58.410 [Actor Thread 12] ERROR nextflow.processor.TaskProcessor - Error executing process > 'FASTQC (1)'
 
-1 error
+Caused by:
+  Failed to pull singularity image
+    command: singularity pull  --name biocontainers-fastqc-v0.11.9_cv8.img.pulling.1772104918386 docker://biocontainers/fastqc:v0.11.9_cv8 > /dev/null
+    status : 127
+    hint   : Try and increase singularity.pullTimeout in the config (current is "20m")
+    message:
+      bash: line 1: singularity: command not found
 
-NOTE: If this is the beginning of a process or workflow, there may be a syntax error in the body, such as a missing or extra comma, for which a more specific error message could not be produced.
-	at nextflow.script.parser.v1.ScriptLoaderV1.parse0(ScriptLoaderV1.groovy:204)
-	at nextflow.script.parser.v1.ScriptLoaderV1.parse(ScriptLoaderV1.groovy:215)
-	at nextflow.script.parser.v1.ScriptLoaderV1.parse(ScriptLoaderV1.groovy)
-	at nextflow.script.ScriptRunner.parseScript(ScriptRunner.groovy:232)
-	at nextflow.script.ScriptRunner.execute(ScriptRunner.groovy:137)
-	at nextflow.cli.CmdRun.run(CmdRun.groovy:379)
-	at nextflow.cli.Launcher.run(Launcher.groovy:513)
-	at nextflow.cli.Launcher.main(Launcher.groovy:673)
-Caused by: org.codehaus.groovy.control.MultipleCompilationErrorsException: startup failed:
-Script_b693d440c0185475: 20: Unexpected input: '{' @ line 20, column 10.
-   workflow {
-            ^
 
-1 error
+java.lang.IllegalStateException: java.lang.IllegalStateException: Failed to pull singularity image
+  command: singularity pull  --name biocontainers-fastqc-v0.11.9_cv8.img.pulling.1772104918386 docker://biocontainers/fastqc:v0.11.9_cv8 > /dev/null
+  status : 127
+  hint   : Try and increase singularity.pullTimeout in the config (current is "20m")
+  message:
+    bash: line 1: singularity: command not found
 
-	at org.codehaus.groovy.control.ErrorCollector.failIfErrors(ErrorCollector.java:292)
-	at org.codehaus.groovy.control.ErrorCollector.addFatalError(ErrorCollector.java:148)
-	at org.apache.groovy.parser.antlr4.AstBuilder.collectSyntaxError(AstBuilder.java:4730)
-	at org.apache.groovy.parser.antlr4.AstBuilder.access$100(AstBuilder.java:169)
-	at org.apache.groovy.parser.antlr4.AstBuilder$3.syntaxError(AstBuilder.java:4741)
-	at groovyjarjarantlr4.v4.runtime.ProxyErrorListener.syntaxError(ProxyErrorListener.java:44)
-	at groovyjarjarantlr4.v4.runtime.Parser.notifyErrorListeners(Parser.java:543)
-	at groovyjarjarantlr4.v4.runtime.DefaultErrorStrategy.notifyErrorListeners(DefaultErrorStrategy.java:154)
-	at org.apache.groovy.parser.antlr4.internal.DescriptiveErrorStrategy.reportInputMismatch(DescriptiveErrorStrategy.java:104)
-	at org.apache.groovy.parser.antlr4.internal.DescriptiveErrorStrategy.recover(DescriptiveErrorStrategy.java:55)
-	at org.apache.groovy.parser.antlr4.internal.DescriptiveErrorStrategy.recoverInline(DescriptiveErrorStrategy.java:68)
-	at groovyjarjarantlr4.v4.runtime.Parser.match(Parser.java:213)
-	at org.apache.groovy.parser.antlr4.GroovyParser.compilationUnit(GroovyParser.java:368)
-	at org.apache.groovy.parser.antlr4.AstBuilder.buildCST(AstBuilder.java:243)
-	at org.apache.groovy.parser.antlr4.AstBuilder.buildCST(AstBuilder.java:221)
-	at org.apache.groovy.parser.antlr4.AstBuilder.buildAST(AstBuilder.java:262)
-	at org.apache.groovy.parser.antlr4.Antlr4ParserPlugin.buildAST(Antlr4ParserPlugin.java:58)
-	at org.codehaus.groovy.control.SourceUnit.buildAST(SourceUnit.java:256)
-	at java.base/java.util.Iterator.forEachRemaining(Iterator.java:133)
-	at java.base/java.util.Spliterators$IteratorSpliterator.forEachRemaining(Spliterators.java:1939)
-	at java.base/java.util.stream.ReferencePipeline$Head.forEach(ReferencePipeline.java:762)
-	at org.codehaus.groovy.control.CompilationUnit.compile(CompilationUnit.java:663)
-	at groovy.lang.GroovyClassLoader.doParseClass(GroovyClassLoader.java:365)
-	at groovy.lang.GroovyClassLoader.lambda$parseClass$2(GroovyClassLoader.java:314)
-	at org.codehaus.groovy.runtime.memoize.StampedCommonCache.compute(StampedCommonCache.java:163)
-	at org.codehaus.groovy.runtime.memoize.StampedCommonCache.getAndPut(StampedCommonCache.java:154)
-	at groovy.lang.GroovyClassLoader.parseClass(GroovyClassLoader.java:314)
-	at groovy.lang.GroovyShell.parseClass(GroovyShell.java:572)
-	at groovy.lang.GroovyShell.parse(GroovyShell.java:585)
-	at groovy.lang.GroovyShell.parse(GroovyShell.java:639)
-	at groovy.lang.GroovyShell.parse(GroovyShell.java:643)
-	at nextflow.script.parser.v1.ScriptLoaderV1.parse0(ScriptLoaderV1.groovy:183)
-	... 7 common frames omitted
+	at nextflow.container.SingularityCache.getCachePathFor(SingularityCache.groovy:352)
+	at nextflow.container.ContainerHandler.createSingularityCache(ContainerHandler.groovy:108)
+	at nextflow.container.ContainerHandler.normalizeImageName(ContainerHandler.groovy:75)
+	at nextflow.container.resolver.DefaultContainerResolver.resolveImage0(DefaultContainerResolver.groovy:68)
+	at nextflow.container.resolver.DefaultContainerResolver.resolveImage(DefaultContainerResolver.groovy:61)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.processor.TaskRun.containerInfo0(TaskRun.groovy:697)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+	at groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1333)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1088)
+	at org.codehaus.groovy.runtime.ScriptBytecodeAdapter.invokeMethodOnCurrentN(ScriptBytecodeAdapter.java:96)
+	at nextflow.processor.TaskRun.this$dist$invoke$1(TaskRun.groovy)
+	at nextflow.processor.TaskRun$4.methodMissing(TaskRun.groovy)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+	at groovy.lang.MetaClassImpl.invokeMissingMethod(MetaClassImpl.java:924)
+	at groovy.lang.MetaClassImpl.invokePropertyOrMissing(MetaClassImpl.java:1413)
+	at groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1335)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1088)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.processor.TaskRun$4.apply(TaskRun.groovy:678)
+	at nextflow.processor.TaskRun$4.apply(TaskRun.groovy)
+	at java.base/java.util.concurrent.ConcurrentHashMap.computeIfAbsent(ConcurrentHashMap.java:1708)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.processor.TaskRun.containerInfo(TaskRun.groovy:675)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.processor.TaskRun.getContainer(TaskRun.groovy:709)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.processor.TaskRun.isContainerEnabled(TaskRun.groovy:775)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.processor.TaskProcessor.createTaskHashKey(TaskProcessor.groovy:2205)
+	at org.codehaus.groovy.vmplugin.v8.IndyInterface.fromCache(IndyInterface.java:321)
+	at nextflow.processor.TaskProcessor.invokeTask(TaskProcessor.groovy:656)
+	at nextflow.processor.InvokeTaskAdapter.call(InvokeTaskAdapter.groovy:52)
+	at groovyx.gpars.dataflow.operator.DataflowOperatorActor.startTask(DataflowOperatorActor.java:120)
+	at groovyx.gpars.dataflow.operator.ForkingDataflowOperatorActor.access$001(ForkingDataflowOperatorActor.java:35)
+	at groovyx.gpars.dataflow.operator.ForkingDataflowOperatorActor$1.run(ForkingDataflowOperatorActor.java:58)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: java.lang.IllegalStateException: Failed to pull singularity image
+  command: singularity pull  --name biocontainers-fastqc-v0.11.9_cv8.img.pulling.1772104918386 docker://biocontainers/fastqc:v0.11.9_cv8 > /dev/null
+  status : 127
+  hint   : Try and increase singularity.pullTimeout in the config (current is "20m")
+  message:
+    bash: line 1: singularity: command not found
+
+	at nextflow.container.SingularityCache.runCommand(SingularityCache.groovy:304)
+	at nextflow.container.SingularityCache.downloadContainerImage0(SingularityCache.groovy:271)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+	at groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1333)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1088)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at org.codehaus.groovy.runtime.InvokerHelper.invokePogoMethod(InvokerHelper.java:645)
+	at org.codehaus.groovy.runtime.InvokerHelper.invokeMethod(InvokerHelper.java:628)
+	at org.codehaus.groovy.runtime.InvokerHelper.invokeMethodSafe(InvokerHelper.java:82)
+	at nextflow.container.SingularityCache$_downloadContainerImage_closure1.doCall(SingularityCache.groovy:239)
+	at nextflow.container.SingularityCache$_downloadContainerImage_closure1.call(SingularityCache.groovy)
+	at nextflow.file.FileMutex.lock(FileMutex.groovy:106)
+	at nextflow.container.SingularityCache.downloadContainerImage(SingularityCache.groovy:239)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.groovy.reflection.CachedMethod.invoke(CachedMethod.java:343)
+	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
+	at groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1333)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1088)
+	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1007)
+	at org.codehaus.groovy.runtime.InvokerHelper.invokePogoMethod(InvokerHelper.java:645)
+	at org.codehaus.groovy.runtime.InvokerHelper.invokeMethod(InvokerHelper.java:628)
+	at org.codehaus.groovy.runtime.InvokerHelper.invokeMethodSafe(InvokerHelper.java:82)
+	at nextflow.container.SingularityCache$_getLazyImagePath_closure2.doCall(SingularityCache.groovy:329)
+	at nextflow.container.SingularityCache$_getLazyImagePath_closure2.call(SingularityCache.groovy)
+	at groovyx.gpars.dataflow.LazyDataflowVariable$1.run(LazyDataflowVariable.java:70)
+	... 3 common frames omitted
+Feb-26 16:51:58.415 [Actor Thread 12] DEBUG nextflow.Session - Session aborted -- Cause: java.lang.IllegalStateException: Failed to pull singularity image
+  command: singularity pull  --name biocontainers-fastqc-v0.11.9_cv8.img.pulling.1772104918386 docker://biocontainers/fastqc:v0.11.9_cv8 > /dev/null
+  status : 127
+  hint   : Try and increase singularity.pullTimeout in the config (current is "20m")
+  message:
+    bash: line 1: singularity: command not found
+
+Feb-26 16:51:58.439 [Actor Thread 12] DEBUG nextflow.Session - The following nodes are still active:
+[process] FASTQC
+  status=ACTIVE
+  port 0: (queue) closed; channel: -
+  port 1: (cntrl) -     ; channel: $
+
+[process] SORT_BAM
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (cntrl) -     ; channel: $
+
+[process] MARKDUP
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (cntrl) -     ; channel: $
+
+[process] INDEX_BAM
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (cntrl) -     ; channel: $
+
+[process] HAPLOTYPECALLER
+  status=ACTIVE
+  port 0: (queue) OPEN  ; channel: -
+  port 1: (value) bound ; channel: reference_dir
+  port 2: (cntrl) -     ; channel: $
+
+Feb-26 16:51:58.446 [main] DEBUG nextflow.Session - Session await > all processes finished
+Feb-26 16:51:58.447 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Feb-26 16:51:58.447 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+Feb-26 16:51:58.447 [Actor Thread 13] DEBUG nextflow.processor.TaskProcessor - Handling unexpected condition for
+  task: name=FASTQC; work-dir=null
+  error [java.lang.InterruptedException]: java.lang.InterruptedException
+Feb-26 16:51:58.451 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=0; failedCount=0; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=0ms; failedDuration=0ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=0; peakCpus=0; peakMemory=0; ]
+Feb-26 16:51:58.627 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Feb-26 16:51:58.642 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye

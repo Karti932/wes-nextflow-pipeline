@@ -1,96 +1,98 @@
-Feb-26 16:46:20.186 [main] DEBUG nextflow.cli.Launcher - $> nextflow run main.nf --reads 'test_data/*_{1,2}.fastq.gz' --reference_dir test_reference -resume
-Feb-26 16:46:20.266 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 25.04.7
-Feb-26 16:46:20.282 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/karthik/.nextflow/plugins; core-plugins: nf-amazon@2.15.0-patch1,nf-azure@1.16.0-patch1,nf-cloudcache@0.4.3,nf-codecommit@0.2.3,nf-console@1.2.1,nf-google@1.21.1,nf-k8s@1.0.0,nf-tower@1.11.4-patch1,nf-wave@1.12.1
-Feb-26 16:46:20.299 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
-Feb-26 16:46:20.299 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
-Feb-26 16:46:20.302 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
-Feb-26 16:46:20.310 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
-Feb-26 16:46:20.325 [main] DEBUG nextflow.config.ConfigBuilder - Found config local: /home/karthik/wes-pipeline/nextflow.config
-Feb-26 16:46:20.327 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /home/karthik/wes-pipeline/nextflow.config
-Feb-26 16:46:20.348 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/karthik/.nextflow/secrets/store.json
-Feb-26 16:46:20.351 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@bb095] - activable => nextflow.secret.LocalSecretsProvider@bb095
-Feb-26 16:46:20.361 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `standard`
-Feb-26 16:46:20.730 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 from script declaration
-Feb-26 16:46:20.740 [main] DEBUG nextflow.cli.CmdRun - Launching `main.nf` [suspicious_mccarthy] DSL2 - revision: 1f000e2b34
-Feb-26 16:46:20.741 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
-Feb-26 16:46:20.741 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
-Feb-26 16:46:20.778 [main] DEBUG nextflow.Session - Session UUID: 068792bb-8daf-4ece-bf98-f3fadc2ce649
-Feb-26 16:46:20.778 [main] DEBUG nextflow.Session - Run name: suspicious_mccarthy
-Feb-26 16:46:20.778 [main] DEBUG nextflow.Session - Executor pool size: 12
-Feb-26 16:46:20.785 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
-Feb-26 16:46:20.789 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=36; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
-Feb-26 16:46:20.804 [main] DEBUG nextflow.cli.CmdRun - 
+Feb-28 10:41:52.169 [main] DEBUG nextflow.cli.Launcher - $> nextflow run main.nf --reads 'test_data/*_{1,2}.fastq.gz' --reference_dir test_reference
+Feb-28 10:41:52.301 [main] DEBUG nextflow.cli.CmdRun - N E X T F L O W  ~  version 25.04.7
+Feb-28 10:41:52.329 [main] DEBUG nextflow.plugin.PluginsFacade - Setting up plugin manager > mode=prod; embedded=false; plugins-dir=/home/karthik/.nextflow/plugins; core-plugins: nf-amazon@2.15.0-patch1,nf-azure@1.16.0-patch1,nf-cloudcache@0.4.3,nf-codecommit@0.2.3,nf-console@1.2.1,nf-google@1.21.1,nf-k8s@1.0.0,nf-tower@1.11.4-patch1,nf-wave@1.12.1
+Feb-28 10:41:52.359 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Enabled plugins: []
+Feb-28 10:41:52.360 [main] INFO  o.pf4j.DefaultPluginStatusProvider - Disabled plugins: []
+Feb-28 10:41:52.364 [main] INFO  org.pf4j.DefaultPluginManager - PF4J version 3.12.0 in 'deployment' mode
+Feb-28 10:41:52.378 [main] INFO  org.pf4j.AbstractPluginManager - No plugins
+Feb-28 10:41:52.406 [main] DEBUG nextflow.config.ConfigBuilder - Found config local: /home/karthik/wes-pipeline/nextflow.config
+Feb-28 10:41:52.409 [main] DEBUG nextflow.config.ConfigBuilder - Parsing config file: /home/karthik/wes-pipeline/nextflow.config
+Feb-28 10:41:52.449 [main] DEBUG n.secret.LocalSecretsProvider - Secrets store: /home/karthik/.nextflow/secrets/store.json
+Feb-28 10:41:52.455 [main] DEBUG nextflow.secret.SecretsLoader - Discovered secrets providers: [nextflow.secret.LocalSecretsProvider@5f14a673] - activable => nextflow.secret.LocalSecretsProvider@5f14a673
+Feb-28 10:41:52.473 [main] DEBUG nextflow.config.ConfigBuilder - Applying config profile: `standard`
+Feb-28 10:41:53.154 [main] DEBUG nextflow.cli.CmdRun - Applied DSL=2 from script declaration
+Feb-28 10:41:53.171 [main] DEBUG nextflow.cli.CmdRun - Launching `main.nf` [silly_stallman] DSL2 - revision: c693b925c5
+Feb-28 10:41:53.173 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins default=[]
+Feb-28 10:41:53.173 [main] DEBUG nextflow.plugin.PluginsFacade - Plugins resolved requirement=[]
+Feb-28 10:41:53.240 [main] DEBUG nextflow.Session - Session UUID: c21cc5f3-fb53-4da8-9211-d57dd162b3eb
+Feb-28 10:41:53.240 [main] DEBUG nextflow.Session - Run name: silly_stallman
+Feb-28 10:41:53.241 [main] DEBUG nextflow.Session - Executor pool size: 12
+Feb-28 10:41:53.252 [main] DEBUG nextflow.file.FilePorter - File porter settings maxRetries=3; maxTransfers=50; pollTimeout=null
+Feb-28 10:41:53.261 [main] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'FileTransfer' minSize=10; maxSize=36; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Feb-28 10:41:53.289 [main] DEBUG nextflow.cli.CmdRun - 
   Version: 25.04.7 build 5955
   Created: 08-09-2025 13:29 UTC (18:59 IDT)
   System: Linux 6.17.0-14-generic
   Runtime: Groovy 4.0.26 on OpenJDK 64-Bit Server VM 21.0.10+7-Ubuntu-124.04
   Encoding: UTF-8 (UTF-8)
-  Process: 31736@karthik-LOQ-15IAX9 [127.0.1.1]
-  CPUs: 12 - Mem: 15.3 GB (1.6 GB) - Swap: 4 GB (4 GB)
-Feb-26 16:46:20.828 [main] DEBUG nextflow.Session - Work-dir: /home/karthik/wes-pipeline/work [ext2/ext3]
-Feb-26 16:46:20.829 [main] DEBUG nextflow.Session - Script base path does not exist or is not a directory: /home/karthik/wes-pipeline/bin
-Feb-26 16:46:20.836 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
-Feb-26 16:46:20.843 [main] DEBUG nextflow.Session - Observer factory: DefaultObserverFactory
-Feb-26 16:46:20.847 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
-Feb-26 16:46:20.866 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
-Feb-26 16:46:20.873 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 13; maxThreads: 1000
-Feb-26 16:46:20.917 [main] DEBUG nextflow.Session - Session start
-Feb-26 16:46:21.069 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
-Feb-26 16:46:21.404 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withName:FASTQC` matches process FASTQC
-Feb-26 16:46:21.412 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
-Feb-26 16:46:21.412 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
-Feb-26 16:46:21.417 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
-Feb-26 16:46:21.423 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=12; memory=15.3 GB; capacity=12; pollInterval=100ms; dumpInterval=5m
-Feb-26 16:46:21.425 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
-Feb-26 16:46:21.443 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'FASTQC': maxForks=0; fair=false; array=0
-Feb-26 16:46:21.473 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withName:BWA_ALIGN` matches process BWA_ALIGN
-Feb-26 16:46:21.477 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
-Feb-26 16:46:21.477 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
-Feb-26 16:46:21.478 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'BWA_ALIGN': maxForks=0; fair=false; array=0
-Feb-26 16:46:21.493 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
-Feb-26 16:46:21.493 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
-Feb-26 16:46:21.493 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'SORT_BAM': maxForks=0; fair=false; array=0
-Feb-26 16:46:21.497 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withName:MARKDUP` matches process MARKDUP
-Feb-26 16:46:21.498 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
-Feb-26 16:46:21.498 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
-Feb-26 16:46:21.499 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'MARKDUP': maxForks=0; fair=false; array=0
-Feb-26 16:46:21.504 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
-Feb-26 16:46:21.504 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
-Feb-26 16:46:21.504 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'INDEX_BAM': maxForks=0; fair=false; array=0
-Feb-26 16:46:21.509 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withName:HAPLOTYPECALLER` matches process HAPLOTYPECALLER
-Feb-26 16:46:21.510 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
-Feb-26 16:46:21.510 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
-Feb-26 16:46:21.511 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'HAPLOTYPECALLER': maxForks=0; fair=false; array=0
-Feb-26 16:46:21.513 [main] DEBUG nextflow.Session - Workflow process names [dsl2]: FASTQC, BWA_ALIGN, MARKDUP, INDEX_BAM, SORT_BAM, HAPLOTYPECALLER
-Feb-26 16:46:21.521 [main] WARN  nextflow.Session - There's no process matching config selector: SORT
-Feb-26 16:46:21.523 [main] DEBUG nextflow.Session - Igniting dataflow network (7)
-Feb-26 16:46:21.528 [PathVisitor-1] DEBUG nextflow.file.PathVisitor - files for syntax: glob; folder: test_data/; pattern: *_{1,2}.fastq.gz; options: [:]
-Feb-26 16:46:21.528 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > FASTQC
-Feb-26 16:46:21.528 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > BWA_ALIGN
-Feb-26 16:46:21.529 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > SORT_BAM
-Feb-26 16:46:21.529 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > MARKDUP
-Feb-26 16:46:21.529 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > INDEX_BAM
-Feb-26 16:46:21.529 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > HAPLOTYPECALLER
-Feb-26 16:46:21.530 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
+  Process: 7668@karthik-LOQ-15IAX9 [127.0.1.1]
+  CPUs: 12 - Mem: 15.3 GB (7.3 GB) - Swap: 4 GB (4 GB)
+Feb-28 10:41:53.325 [main] DEBUG nextflow.Session - Work-dir: /home/karthik/wes-pipeline/work [ext2/ext3]
+Feb-28 10:41:53.326 [main] DEBUG nextflow.Session - Script base path does not exist or is not a directory: /home/karthik/wes-pipeline/bin
+Feb-28 10:41:53.342 [main] DEBUG nextflow.executor.ExecutorFactory - Extension executors providers=[]
+Feb-28 10:41:53.355 [main] DEBUG nextflow.Session - Observer factory: DefaultObserverFactory
+Feb-28 10:41:53.363 [main] DEBUG nextflow.Session - Observer factory (v2): LinObserverFactory
+Feb-28 10:41:53.404 [main] DEBUG nextflow.cache.CacheFactory - Using Nextflow cache factory: nextflow.cache.DefaultCacheFactory
+Feb-28 10:41:53.417 [main] DEBUG nextflow.util.CustomThreadPool - Creating default thread pool > poolSize: 13; maxThreads: 1000
+Feb-28 10:41:53.519 [main] DEBUG nextflow.Session - Session start
+Feb-28 10:41:53.852 [main] DEBUG nextflow.script.ScriptRunner - > Launching execution
+Feb-28 10:41:54.300 [main] WARN  nextflow.script.ScriptBinding - Access to undefined parameter `variant_caller` -- Initialise it to a default value eg. `params.variant_caller = some_value`
+Feb-28 10:41:54.476 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withName:FASTQC` matches process FASTQC
+Feb-28 10:41:54.488 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Feb-28 10:41:54.488 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Feb-28 10:41:54.496 [main] DEBUG nextflow.executor.Executor - [warm up] executor > local
+Feb-28 10:41:54.504 [main] DEBUG n.processor.LocalPollingMonitor - Creating local task monitor for executor 'local' > cpus=12; memory=15.3 GB; capacity=12; pollInterval=100ms; dumpInterval=5m
+Feb-28 10:41:54.507 [main] DEBUG n.processor.TaskPollingMonitor - >>> barrier register (monitor: local)
+Feb-28 10:41:54.537 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'FASTQC': maxForks=0; fair=false; array=0
+Feb-28 10:41:54.587 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withName:BWA_ALIGN` matches process BWA_ALIGN
+Feb-28 10:41:54.593 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Feb-28 10:41:54.593 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Feb-28 10:41:54.594 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'BWA_ALIGN': maxForks=0; fair=false; array=0
+Feb-28 10:41:54.604 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Feb-28 10:41:54.604 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Feb-28 10:41:54.605 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'SORT_BAM': maxForks=0; fair=false; array=0
+Feb-28 10:41:54.611 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withName:MARKDUP` matches process MARKDUP
+Feb-28 10:41:54.613 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Feb-28 10:41:54.613 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Feb-28 10:41:54.614 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'MARKDUP': maxForks=0; fair=false; array=0
+Feb-28 10:41:54.622 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Feb-28 10:41:54.622 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Feb-28 10:41:54.623 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'INDEX_BAM': maxForks=0; fair=false; array=0
+Feb-28 10:41:54.631 [main] DEBUG nextflow.script.ProcessConfig - Config settings `withName:HAPLOTYPECALLER` matches process HAPLOTYPECALLER
+Feb-28 10:41:54.632 [main] DEBUG nextflow.executor.ExecutorFactory - << taskConfig executor: local
+Feb-28 10:41:54.633 [main] DEBUG nextflow.executor.ExecutorFactory - >> processorType: 'local'
+Feb-28 10:41:54.634 [main] DEBUG nextflow.processor.TaskProcessor - Creating process 'HAPLOTYPECALLER': maxForks=0; fair=false; array=0
+Feb-28 10:41:54.637 [main] DEBUG nextflow.Session - Workflow process names [dsl2]: FASTQC, BWA_ALIGN, MARKDUP, INDEX_BAM, SORT_BAM, DEEPVARIANT, HAPLOTYPECALLER
+Feb-28 10:41:54.651 [main] WARN  nextflow.Session - There's no process matching config selector: SORT
+Feb-28 10:41:54.655 [main] DEBUG nextflow.Session - Igniting dataflow network (7)
+Feb-28 10:41:54.661 [PathVisitor-1] DEBUG nextflow.file.PathVisitor - files for syntax: glob; folder: test_data/; pattern: *_{1,2}.fastq.gz; options: [:]
+Feb-28 10:41:54.661 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > FASTQC
+Feb-28 10:41:54.662 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > BWA_ALIGN
+Feb-28 10:41:54.662 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > SORT_BAM
+Feb-28 10:41:54.663 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > MARKDUP
+Feb-28 10:41:54.663 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > INDEX_BAM
+Feb-28 10:41:54.664 [main] DEBUG nextflow.processor.TaskProcessor - Starting process > HAPLOTYPECALLER
+Feb-28 10:41:54.666 [main] DEBUG nextflow.script.ScriptRunner - Parsed script files:
   Script_d675c9d34798cb14: /home/karthik/wes-pipeline/modules/index_bam.nf
   Script_9dd6c2c34a2bf61e: /home/karthik/wes-pipeline/modules/bwa_align.nf
+  Script_3fbde5621f22e71c: /home/karthik/wes-pipeline/main.nf
   Script_92f4908e62695bff: /home/karthik/wes-pipeline/modules/haplotypecaller.nf
   Script_9c06706e4e671b6c: /home/karthik/wes-pipeline/modules/markdup.nf
-  Script_514dfee19a1fb823: /home/karthik/wes-pipeline/main.nf
-  Script_19277c6bc144a923: /home/karthik/wes-pipeline/modules/fastqc.nf
+  Script_cf01d4d3f0b2a68b: /home/karthik/wes-pipeline/modules/deepvariant.nf
   Script_84f21d8f52926fb5: /home/karthik/wes-pipeline/modules/samtools_sort.nf
-Feb-26 16:46:21.530 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
-Feb-26 16:46:21.530 [main] DEBUG nextflow.Session - Session await
-Feb-26 16:46:21.688 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
-Feb-26 16:46:21.690 [Task submitter] INFO  nextflow.Session - [a0/912ee5] Submitted process > BWA_ALIGN (sample)
-Feb-26 16:46:21.720 [Actor Thread 12] INFO  nextflow.processor.TaskProcessor - [f0/c819c5] Cached process > FASTQC (sample)
-Feb-26 16:46:21.730 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 1; name: BWA_ALIGN (sample); status: COMPLETED; exit: 127; error: -; workDir: /home/karthik/wes-pipeline/work/a0/912ee50a81fd0a37a8bb6f7a6555b1]
-Feb-26 16:46:21.731 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=36; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
-Feb-26 16:46:21.742 [TaskFinalizer-1] DEBUG nextflow.processor.TaskProcessor - Handling unexpected condition for
-  task: name=BWA_ALIGN (sample); work-dir=/home/karthik/wes-pipeline/work/a0/912ee50a81fd0a37a8bb6f7a6555b1
+  Script_19277c6bc144a923: /home/karthik/wes-pipeline/modules/fastqc.nf
+Feb-28 10:41:54.666 [main] DEBUG nextflow.script.ScriptRunner - > Awaiting termination 
+Feb-28 10:41:54.666 [main] DEBUG nextflow.Session - Session await
+Feb-28 10:41:54.900 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Feb-28 10:41:54.903 [Task submitter] INFO  nextflow.Session - [84/a05dac] Submitted process > BWA_ALIGN (sample)
+Feb-28 10:41:54.915 [Task submitter] DEBUG n.executor.local.LocalTaskHandler - Launch cmd line: /bin/bash -ue .command.run
+Feb-28 10:41:54.916 [Task submitter] INFO  nextflow.Session - [ac/bd92e1] Submitted process > FASTQC (sample)
+Feb-28 10:41:54.975 [Task monitor] DEBUG n.processor.TaskPollingMonitor - Task completed > TaskHandler[id: 2; name: BWA_ALIGN (sample); status: COMPLETED; exit: 127; error: -; workDir: /home/karthik/wes-pipeline/work/84/a05dacf46cf455d329e71bc1aab3c7]
+Feb-28 10:41:54.977 [Task monitor] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'TaskFinalizer' minSize=10; maxSize=36; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
+Feb-28 10:41:54.997 [TaskFinalizer-1] DEBUG nextflow.processor.TaskProcessor - Handling unexpected condition for
+  task: name=BWA_ALIGN (sample); work-dir=/home/karthik/wes-pipeline/work/84/a05dacf46cf455d329e71bc1aab3c7
   error [nextflow.exception.ProcessFailedException]: Process `BWA_ALIGN (sample)` terminated with an error exit status (127)
-Feb-26 16:46:21.752 [Actor Thread 12] DEBUG nextflow.util.ThreadPoolBuilder - Creating thread pool 'PublishDir' minSize=10; maxSize=36; workQueue=LinkedBlockingQueue[-1]; allowCoreThreadTimeout=false
-Feb-26 16:46:21.756 [TaskFinalizer-1] ERROR nextflow.processor.TaskProcessor - Error executing process > 'BWA_ALIGN (sample)'
+Feb-28 10:41:55.021 [TaskFinalizer-1] ERROR nextflow.processor.TaskProcessor - Error executing process > 'BWA_ALIGN (sample)'
 
 Caused by:
   Process `BWA_ALIGN (sample)` terminated with an error exit status (127)
@@ -113,13 +115,14 @@ Command error:
   .command.sh: line 5: bwa: command not found
 
 Work dir:
-  /home/karthik/wes-pipeline/work/a0/912ee50a81fd0a37a8bb6f7a6555b1
+  /home/karthik/wes-pipeline/work/84/a05dacf46cf455d329e71bc1aab3c7
 
-Tip: you can try to figure out what's wrong by changing to the process work dir and showing the script file named `.command.sh`
-Feb-26 16:46:21.760 [main] DEBUG nextflow.Session - Session await > all processes finished
-Feb-26 16:46:21.762 [TaskFinalizer-1] DEBUG nextflow.Session - Session aborted -- Cause: Process `BWA_ALIGN (sample)` terminated with an error exit status (127)
-Feb-26 16:46:21.774 [main] DEBUG nextflow.Session - Session await > all barriers passed
-Feb-26 16:46:21.775 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
-Feb-26 16:46:21.781 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=0; failedCount=1; ignoredCount=0; cachedCount=1; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=0; succeedDuration=0ms; failedDuration=72ms; cachedDuration=2.3s;loadCpus=0; loadMemory=0; peakRunning=1; peakCpus=4; peakMemory=8 GB; ]
-Feb-26 16:46:21.982 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
-Feb-26 16:46:21.993 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye
+Tip: you can replicate the issue by changing to the process work dir and entering the command `bash .command.run`
+Feb-28 10:41:55.034 [TaskFinalizer-1] DEBUG nextflow.Session - Session aborted -- Cause: Process `BWA_ALIGN (sample)` terminated with an error exit status (127)
+Feb-28 10:41:55.035 [Task monitor] DEBUG n.processor.TaskPollingMonitor - <<< barrier arrives (monitor: local) - terminating tasks monitor poll loop
+Feb-28 10:41:55.072 [main] DEBUG nextflow.Session - Session await > all processes finished
+Feb-28 10:41:55.072 [main] DEBUG nextflow.Session - Session await > all barriers passed
+Feb-28 10:41:55.082 [main] WARN  n.processor.TaskPollingMonitor - Killing running tasks (1)
+Feb-28 10:41:55.097 [main] DEBUG n.trace.WorkflowStatsObserver - Workflow completed > WorkflowStats[succeededCount=0; failedCount=1; ignoredCount=0; cachedCount=0; pendingCount=0; submittedCount=0; runningCount=0; retriesCount=0; abortedCount=1; succeedDuration=0ms; failedDuration=208ms; cachedDuration=0ms;loadCpus=0; loadMemory=0; peakRunning=2; peakCpus=6; peakMemory=12 GB; ]
+Feb-28 10:41:55.247 [main] DEBUG nextflow.cache.CacheDB - Closing CacheDB done
+Feb-28 10:41:55.278 [main] DEBUG nextflow.script.ScriptRunner - > Execution complete -- Goodbye
