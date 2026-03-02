@@ -1,17 +1,31 @@
 nextflow.enable.dsl=2
 
-include { FASTQC }        from './modules/fastqc.nf'
-include { BWA_ALIGN }     from './modules/bwa_align.nf'
-include { SORT_BAM }      from './modules/samtools_sort.nf'
-include { MARKDUP }       from './modules/markdup.nf'
-include { INDEX_BAM }     from './modules/index_bam.nf'
-include { HAPLOTYPECALLER } from './modules/haplotypecaller.nf'
-include { DEEPVARIANT }   from './modules/deepvariant.nf'
+/*
+ * =============================
+ * Module Includes
+ * =============================
+ */
 
-params.reads = params.reads ?: null
-params.reference_dir = params.reference_dir ?: null
-params.outdir = params.outdir ?: "results"
-params.variant_caller = params.variant_caller ?: "gatk"
+include { FASTP }            from './modules/fastp.nf'
+include { FASTQC }           from './modules/fastqc.nf'
+include { BWA_ALIGN }        from './modules/bwa_align.nf'
+include { SORT_BAM }         from './modules/samtools_sort.nf'
+include { MARKDUP }          from './modules/markdup.nf'
+include { INDEX_BAM }        from './modules/index_bam.nf'
+include { HAPLOTYPECALLER }  from './modules/haplotypecaller.nf'
+include { DEEPVARIANT }      from './modules/deepvariant.nf'
+
+/*
+ * =============================
+ * Parameters
+ * =============================
+ */
+
+params.reads           = params.reads ?: null
+params.reference_dir   = params.reference_dir ?: null
+params.outdir          = params.outdir ?: "results"
+params.variant_caller  = params.variant_caller ?: "gatk"
+params.trim            = params.trim ?: true
 
 if (!params.reads)
     error "Please provide --reads"
@@ -19,23 +33,41 @@ if (!params.reads)
 if (!params.reference_dir)
     error "Please provide --reference_dir"
 
+/*
+ * =============================
+ * Workflow
+ * =============================
+ */
+
 workflow {
 
     reads_ch = Channel.fromFilePairs(params.reads, flat: true)
     reference_dir = file(params.reference_dir)
 
     /*
-     * Alignment + BAM processing
+     * Step 1: fastp (first step)
      */
-    FASTQC(reads_ch)
+    if (params.trim) {
+        processed_reads = FASTP(reads_ch)
+    } else {
+        processed_reads = reads_ch
+    }
 
-    aligned = BWA_ALIGN(reads_ch, reference_dir)
+    /*
+     * Step 2: FASTQC on processed reads
+     */
+    FASTQC(processed_reads)
+
+    /*
+     * Step 3: Alignment + BAM processing
+     */
+    aligned = BWA_ALIGN(processed_reads, reference_dir)
     sorted  = SORT_BAM(aligned)
     marked  = MARKDUP(sorted)
     indexed = INDEX_BAM(marked)
 
     /*
-     * Variant Calling Logic
+     * Step 4: Variant calling
      */
     if (params.variant_caller == "gatk") {
 
