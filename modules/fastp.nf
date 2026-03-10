@@ -2,7 +2,7 @@ process FASTP {
 
     tag "${sample}"
 
-    container "docker://quay.io/biocontainers/fastp:0.23.4--h5f740d0_0"
+    container "quay.io/biocontainers/fastp:0.23.4--h5f740d0_0"
 
     cpus 4
     memory '8 GB'

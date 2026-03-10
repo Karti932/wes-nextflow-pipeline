@@ -2,10 +2,7 @@ process DEEPVARIANT {
 
     tag "${sample}"
 
-    container "docker://google/deepvariant:1.6.0"
-
-    cpus 8
-    memory '16 GB'
+    container "google/deepvariant:1.6.0"
 
     input:
     tuple val(sample), path(markdup_bam), path(bai)
@@ -18,11 +15,13 @@ process DEEPVARIANT {
 
     script:
     """
+    # Copy reference files locally
     cp -r ${reference_dir}/* .
 
     REF=\$(ls *.fa)
 
-    /opt/deepvariant/bin/run_deepvariant \
+    # Run DeepVariant
+    run_deepvariant \
         --model_type=WES \
         --ref=\$REF \
         --reads=${markdup_bam} \

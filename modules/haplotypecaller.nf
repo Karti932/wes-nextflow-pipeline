@@ -2,7 +2,7 @@ process HAPLOTYPECALLER {
 
     tag "${sample}"
 
-    container "docker://broadinstitute/gatk:4.4.0.0"
+    container "broadinstitute/gatk:4.4.0.0"
 
     input:
     tuple val(sample), path(markdup_bam), path(bai)
@@ -22,6 +22,7 @@ process HAPLOTYPECALLER {
     gatk HaplotypeCaller \
         -R \$REF \
         -I ${markdup_bam} \
-        -O ${sample}.vcf.gz
+        -O ${sample}.vcf.gz \
+        --native-pair-hmm-threads ${task.cpus}
     """
 }

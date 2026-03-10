@@ -2,7 +2,7 @@ process INDEX_BAM {
 
     tag "${sample}"
 
-    container "docker://biocontainers/samtools:v1.17-1-deb_cv1"
+    container "quay.io/biocontainers/samtools:1.17--h00cdaf9_0"
 
     input:
     tuple val(sample), path(markdup_bam)
@@ -14,6 +14,6 @@ process INDEX_BAM {
 
     script:
     """
-    samtools index ${markdup_bam}
+    samtools index -@ ${task.cpus} ${markdup_bam}
     """
 }
