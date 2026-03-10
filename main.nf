@@ -12,8 +12,16 @@ include { BWA_ALIGN }        from './modules/bwa_align.nf'
 include { SORT_BAM }         from './modules/samtools_sort.nf'
 include { MARKDUP }          from './modules/markdup.nf'
 include { INDEX_BAM }        from './modules/index_bam.nf'
+
+include { BASE_RECALIBRATOR } from './modules/base_recalibrator.nf'
+include { APPLY_BQSR }        from './modules/apply_bqsr.nf'
+
 include { HAPLOTYPECALLER }  from './modules/haplotypecaller.nf'
 include { DEEPVARIANT }      from './modules/deepvariant.nf'
+
+include { ANNOTATION }       from './modules/annotation.nf'
+include { MULTIQC }          from './modules/multiqc.nf'
+
 
 /*
  * =============================
@@ -33,6 +41,7 @@ if (!params.reads)
 if (!params.reference_dir)
     error "Please provide --reference_dir"
 
+
 /*
  * =============================
  * Workflow
@@ -42,11 +51,13 @@ if (!params.reference_dir)
 workflow {
 
     reads_ch = Channel.fromFilePairs(params.reads, flat: true)
+
     reference_dir = file(params.reference_dir)
 
     /*
-     * Step 1: fastp (first step)
+     * Step 1: fastp (optional trimming)
      */
+
     if (params.trim) {
         processed_reads = FASTP(reads_ch)
     } else {
@@ -54,37 +65,76 @@ workflow {
     }
 
     /*
-     * Step 2: FASTQC on processed reads
+     * Step 2: FASTQC
      */
-    FASTQC(processed_reads)
+
+    fastqc_results = FASTQC(processed_reads)
 
     /*
-     * Step 3: Alignment + BAM processing
+     * Step 3: Alignment
      */
+
     aligned = BWA_ALIGN(processed_reads, reference_dir)
+
+    /*
+     * Step 4: BAM processing
+     */
+
     sorted  = SORT_BAM(aligned)
+
     marked  = MARKDUP(sorted)
+
     indexed = INDEX_BAM(marked)
 
+
     /*
-     * Step 4: Variant calling
+     * Step 5: BQSR (Sarek style)
      */
+
+    recal_table = BASE_RECALIBRATOR(indexed, reference_dir)
+
+    recal_bam   = APPLY_BQSR(indexed, recal_table, reference_dir)
+
+
+    /*
+     * Step 6: Variant calling
+     */
+
     if (params.variant_caller == "gatk") {
 
-        HAPLOTYPECALLER(indexed, reference_dir)
+        variants = HAPLOTYPECALLER(recal_bam, reference_dir)
 
-    } else if (params.variant_caller == "deepvariant") {
+    } 
+    else if (params.variant_caller == "deepvariant") {
 
-        DEEPVARIANT(indexed, reference_dir)
+        variants = DEEPVARIANT(recal_bam, reference_dir)
 
-    } else if (params.variant_caller == "both") {
+    } 
+    else if (params.variant_caller == "both") {
 
-        HAPLOTYPECALLER(indexed, reference_dir)
-        DEEPVARIANT(indexed, reference_dir)
+        gatk_variants  = HAPLOTYPECALLER(recal_bam, reference_dir)
 
-    } else {
+        dv_variants    = DEEPVARIANT(recal_bam, reference_dir)
+
+    } 
+    else {
 
         error "Invalid --variant_caller value. Use: gatk | deepvariant | both"
 
     }
+
+
+    /*
+     * Step 7: Annotation
+     */
+
+    annotated = ANNOTATION(variants)
+
+
+    /*
+     * Step 8: MultiQC report
+     */
+
+    MULTIQC(fastqc_results)
+
 }
